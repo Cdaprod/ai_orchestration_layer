@@ -1,3 +1,10 @@
+<!-- cdaprod:branding:start -->
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Cdaprod/Cdaprod/main/assets/branding/logo.svg#gh-light-mode-only" alt="Cdaprod/" width="80%">
+  <img src="https://raw.githubusercontent.com/Cdaprod/Cdaprod/main/assets/branding/logo-dark.svg#gh-dark-mode-only" alt="Cdaprod/" width="80%">
+</p>
+<!-- cdaprod:branding:end -->
+
 # AI Orchestration Layer
 
 The AI Orchestration Layer is a comprehensive solution for integrating various components like Large Language Models (LLMs), AI tools, object stores, and vector databases into a seamless and unified orchestration and management layer. This repository provides tools to streamline the development, deployment, and scaling of AI applications.
